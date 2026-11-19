@@ -76,7 +76,6 @@ export default defineNuxtConfig({
   },
   image: { provider: 'ipx', quality: 75 },
   nitro: {
-    preset: 'node-server',
     prerender: {
       routes: [...routes, '/robots.txt', '/sitemap.xml', '/opengraph-image'],
       crawlLinks: false,
