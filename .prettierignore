@@ -1,0 +1,18 @@
+# Зависимости и результаты сборки Nuxt
+node_modules/
+.nuxt/
+.output/
+.cache/
+public/fonts/
+public/scripts/
+package-lock.json
+
+# Результаты тестов
+coverage/
+playwright-report/
+test-results/
+artifacts/
+
+# Скилы из внешних репозиториев
+.agents/skills/nuxt/
+.agents/skills/vue-best-practices/
