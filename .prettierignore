@@ -1,4 +1,4 @@
-# Зависимости и результаты сборки Nuxt
+# Dependencies and Nuxt build output
 node_modules/
 .nuxt/
 .output/
@@ -7,12 +7,12 @@ public/fonts/
 public/scripts/
 package-lock.json
 
-# Результаты тестов
+# Test results
 coverage/
 playwright-report/
 test-results/
 artifacts/
 
-# Скилы из внешних репозиториев
+# Skills from external repositories
 .agents/skills/nuxt/
 .agents/skills/vue-best-practices/

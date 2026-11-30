@@ -1,32 +1,32 @@
-# Портфолио Олега Слепова
+# Portfolio
 
-Портфолио на Nuxt 4, Vue 3 и TypeScript. Главная и пять кейсов доступны на русском по адресу `/` и на английском по адресу `/en`. Nuxt генерирует HTML всех 12 страниц при сборке. Локальные изображения обрабатывает Nuxt Image, карусели работают на Embla.
+This portfolio uses Nuxt 4, Vue 3, and TypeScript. The Russian (`/`) and English (`/en`) versions each include a home page and five case studies. Nuxt prerenders all 12 pages at build time. Nuxt Image processes local images, and Embla powers the carousels.
 
-## Локальный запуск
+## Local development
 
-Используйте Node.js 24 и npm. Из корня проекта выполните
+Use Node.js 24 and npm. From the project root, install the dependencies and start the development server.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Сайт откроется по адресу [localhost:3000](http://localhost:3000).
+Open the site at [localhost:3000](http://localhost:3000).
 
-## Production-сборка
+## Production build
 
 ```sh
 npm run build
 npm run start
 ```
 
-Порт можно изменить через `NITRO_PORT`. Для собственного домена задайте `NUXT_PUBLIC_SITE_URL` перед сборкой. Пример находится в `.env.example`. Значение по умолчанию — `https://example.com`. Этот адрес используется в canonical, языковых ссылках, Open Graph и sitemap.
+Set `NITRO_PORT` to change the server port. For a custom domain, set `NUXT_PUBLIC_SITE_URL` before building. The default is `https://example.com`, as shown in `.env.example`. The site uses this URL for canonical links, alternate language links, Open Graph metadata, and the sitemap.
 
-## Содержимое
+## Content
 
-Тексты интерфейса, каталог проектов, переводы и контакты находятся в `app/content`. Каждый кейс имеет два Markdown-файла в `app/content/case-studies`. Разметка текста генерируется при сборке. Исходные изображения и PDF лежат в `public`. Для показа кнопки скачивания резюме включите `showCvButton` в `app/content/site.ts`.
+Interface text, the project catalog, translations, and contact details are in `app/content`. Each case study has one Markdown file per language in `app/content/case-studies`. The build converts these files to HTML. Source images and PDFs are in `public`. To show the CV download button, set `showCvButton` to `true` in `app/content/site.ts`.
 
-## Проверки
+## Checks
 
 ```sh
 npm run check
@@ -34,6 +34,6 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-`npm run check` проверяет форматирование и типы, затем запускает Vitest. Для отдельной проверки форматирования используйте `npm run format:check`. Чтобы применить Prettier, выполните `npm run format`.
+`npm run check` checks formatting and types, then runs the Vitest unit tests. Use `npm run format:check` to check formatting on its own or `npm run format` to apply Prettier.
 
-Playwright собирает production-версию, запускает её на локальном порту 3100 и проверяет маршруты, адаптивность, доступность и интерактивные элементы. Чтобы протестировать уже запущенную сборку, задайте `PLAYWRIGHT_BASE_URL`.
+Playwright builds the site for production and starts it locally on port 3100 to test routes, responsive layouts, accessibility, and interactions. To test a build that is already running, set `PLAYWRIGHT_BASE_URL` to its URL.

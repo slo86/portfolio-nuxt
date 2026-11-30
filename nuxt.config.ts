@@ -82,5 +82,14 @@ export default defineNuxtConfig({
       failOnError: true,
     },
   },
-  vite: { plugins: [caseMarkdown()] },
+  vite: {
+    plugins: [caseMarkdown()],
+    $client: {
+      build: {
+        // Nuxt's preload transform needs source maps only during the build.
+        sourcemap: true,
+        rollupOptions: { output: { sourcemap: false } },
+      },
+    },
+  },
 });
